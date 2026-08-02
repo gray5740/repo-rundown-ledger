@@ -1,4 +1,101 @@
 {
-  "last_edition": null,
-  "repos": {}
+  "last_edition": "2026-08-01",
+  "repos": {
+    "yc-software/qm": {
+      "first_featured": "2026-08-01",
+      "last_featured": "2026-08-01",
+      "times_featured": 1,
+      "stars_at_last_feature": 5015,
+      "last_release_seen": "v0.1.4",
+      "note": "featured in 2026-08-01 edition"
+    },
+    "different-ai/openwork": {
+      "first_featured": "2026-08-01",
+      "last_featured": "2026-08-01",
+      "times_featured": 1,
+      "stars_at_last_feature": 19946,
+      "last_release_seen": "v0.18.12",
+      "note": "featured in 2026-08-01 edition"
+    },
+    "TencentCloud/TencentDB-Agent-Memory": {
+      "first_featured": "2026-08-01",
+      "last_featured": "2026-08-01",
+      "times_featured": 1,
+      "stars_at_last_feature": 10300,
+      "last_release_seen": "v1.0.1",
+      "note": "featured in 2026-08-01 edition"
+    },
+    "huggingface/speech-to-speech": {
+      "first_featured": "2026-08-01",
+      "last_featured": "2026-08-01",
+      "times_featured": 1,
+      "stars_at_last_feature": 10216,
+      "last_release_seen": "v0.2.10",
+      "note": "featured in 2026-08-01 edition"
+    },
+    "cjpais/Handy": {
+      "first_featured": "2026-08-01",
+      "last_featured": "2026-08-01",
+      "times_featured": 1,
+      "stars_at_last_feature": 28387,
+      "last_release_seen": "v0.9.4",
+      "note": "featured in 2026-08-01 edition"
+    },
+    "farion1231/cc-switch": {
+      "first_featured": "2026-08-01",
+      "last_featured": "2026-08-01",
+      "times_featured": 1,
+      "stars_at_last_feature": 123263,
+      "last_release_seen": "v3.19.1",
+      "note": "featured in 2026-08-01 edition"
+    },
+    "rohitg00/agentmemory": {
+      "first_featured": "2026-08-01",
+      "last_featured": "2026-08-01",
+      "times_featured": 1,
+      "stars_at_last_feature": 26334,
+      "last_release_seen": "v0.9.28",
+      "note": "featured in 2026-08-01 edition"
+    },
+    "sqliteai/waste": {
+      "first_featured": "2026-08-01",
+      "last_featured": "2026-08-01",
+      "times_featured": 1,
+      "stars_at_last_feature": 685,
+      "last_release_seen": "v0.6.2",
+      "note": "featured in 2026-08-01 edition"
+    },
+    "ChromeDevTools/chrome-devtools-mcp": {
+      "first_featured": "2026-08-01",
+      "last_featured": "2026-08-01",
+      "times_featured": 1,
+      "stars_at_last_feature": 48340,
+      "last_release_seen": "chrome-devtools-mcp-v1.6.0",
+      "note": "featured in 2026-08-01 edition"
+    },
+    "Zipstack/unstract": {
+      "first_featured": "2026-08-01",
+      "last_featured": "2026-08-01",
+      "times_featured": 1,
+      "stars_at_last_feature": 7096,
+      "last_release_seen": "v0.184.1",
+      "note": "featured in 2026-08-01 edition"
+    },
+    "usekaneo/kaneo": {
+      "first_featured": "2026-08-01",
+      "last_featured": "2026-08-01",
+      "times_featured": 1,
+      "stars_at_last_feature": 5696,
+      "last_release_seen": "v2.12.1",
+      "note": "featured in 2026-08-01 edition"
+    },
+    "funador/claude-code-merge-queue": {
+      "first_featured": "2026-08-01",
+      "last_featured": "2026-08-01",
+      "times_featured": 1,
+      "stars_at_last_feature": 116,
+      "last_release_seen": "v0.5.8",
+      "note": "featured in 2026-08-01 edition"
+    }
+  }
 }
